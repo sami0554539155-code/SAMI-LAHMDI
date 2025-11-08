@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Hospital Insurance Coverage Checker",
+  "description": "An application to check and compare insurance coverage for a list of hospitals based on a provided network list, with an option to print the results.",
+  "requestFramePermissions": []
+}
